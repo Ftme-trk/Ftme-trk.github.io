@@ -57,9 +57,11 @@ const portfolio = {
           children: [
             {
               title: "House Price Prediction",
-              description: "A machine learning project that estimates residential property prices.",
-              url: "https://github.com/mhrgn-trk/SmartRAG",
+              description: "A reproducible machine learning project that estimates Tehran apartment listing prices using CatBoost, SGD, and Ridge with temporal evaluation and price-per-square-metre modeling.",
+              // Twemoji by Twitter and other contributors, CC BY 4.0.
               image: "assets/icons/house-emoji.svg",
+              url: "https://github.com/mhrgn-trk/tehran-apartment-price-estimator",
+              linkLabel: "View project repository",
             },
           ],
         },
@@ -67,7 +69,7 @@ const portfolio = {
           title: "Bachelor’s Final Project",
           image: "assets/images/hakim-sabzevari-university.png",
           description: "My undergraduate final project at Hakim Sabzevari University explores local document indexing and retrieval with SmartRAG.",
-          subtitle: "https://github.com/mhrgn-trk/tehran-apartment-price-estimator",
+          subtitle: "",
           children: [
             {
               title: "SmartRAG",
