@@ -32,7 +32,7 @@ const portfolio = {
           title: "LinkedIn",
           image: "assets/icons/linkedin-icon.svg",
           description: "Connect with me on LinkedIn.",
-          url: "https://www.linkedin.com/in/mehrgan-torkamani-a0900444a",
+          url: "https://www.linkedin.com/in/fatemeh-anna-torkamani-a0900444a/",
           linkLabel: "View LinkedIn profile",
         },
       ],
@@ -46,8 +46,8 @@ const portfolio = {
           description: "AI assistants that use tools to answer questions with business data.",
           children: [
             {
-              title: "CRM Agent",
-              description: "Ask a question about company CRM data in plain language. The agent uses tool calling to select the appropriate API, retrieve data from the company database, and present the result to the user.",
+              title: "Novarex Agent",
+              description: "A private AI agent repository designed to help individuals explore, refine, and expand their ideas through structured, context-aware conversations. Built with PostgreSQL, FastAPI, TypeScript, Python, and Docker.",
             },
           ],
         },
@@ -58,7 +58,7 @@ const portfolio = {
             {
               title: "House Price Prediction",
               description: "A machine learning project that estimates residential property prices.",
-              // Twemoji by Twitter and other contributors, CC BY 4.0.
+              url: "https://github.com/mhrgn-trk/SmartRAG",
               image: "assets/icons/house-emoji.svg",
             },
           ],
@@ -67,7 +67,7 @@ const portfolio = {
           title: "Bachelor’s Final Project",
           image: "assets/images/hakim-sabzevari-university.png",
           description: "My undergraduate final project at Hakim Sabzevari University explores local document indexing and retrieval with SmartRAG.",
-          subtitle: "",
+          subtitle: "https://github.com/mhrgn-trk/tehran-apartment-price-estimator",
           children: [
             {
               title: "SmartRAG",
@@ -78,21 +78,18 @@ const portfolio = {
         },
         {
           title: "Research",
-          // Twemoji by Twitter and other contributors, CC BY 4.0.
+          
           image: "assets/icons/research-books.svg",
           description: "Research projects and supporting documents, including work on orange ripeness detection.",
           children: [
             {
               title: "Orange Ripeness Detection",
-              // Photo by freestock.ca: https://commons.wikimedia.org/wiki/File:Orange_Fruit_Close-up.jpg
+              
               image: "assets/images/ripe-orange.jpg",
               description: "A research project focused on distinguishing ripe oranges from unripe ones.",
               url: "https://github.com/mhrgn-trk/orange-ripeness-classifier",
             },
-            {
-              title: "Research Documents",
-              description: "Research documents will appear here once they are published.",
-            },
+            
           ],
         },
       ],
