@@ -1,5 +1,5 @@
 const portfolio = {
-  title: "mehrgan",
+  title: "Fatemeh",
   image: "assets/images/mehrgan-avatar.png",
   description: "Explore my work in applied AI, research, and backend development.",
   children: [
@@ -10,8 +10,8 @@ const portfolio = {
         {
           title: "Email",
           image: "assets/icons/email-icon.svg",
-          description: "mehrgan.torkamanii@gmail.com",
-          url: "mailto:mehrgan.torkamanii@gmail.com",
+          description: "fatemeh.torkamaniii7@gmail.com",
+          url: "mailto:fatemeh.torkamaniii7@gmail.com",
           linkLabel: "Send an email",
         },
         {
@@ -25,7 +25,7 @@ const portfolio = {
           title: "GitHub",
           image: "assets/icons/github-icon.svg",
           description: "Find my repositories and projects on GitHub.",
-          url: "https://github.com/mhrgn-trk",
+          url: "https://github.com/Ftme-trk",
           linkLabel: "View GitHub profile",
         },
         {
@@ -60,7 +60,7 @@ const portfolio = {
               description: "A reproducible machine learning project that estimates Tehran apartment listing prices using CatBoost, SGD, and Ridge with temporal evaluation and price-per-square-metre modeling.",
               // Twemoji by Twitter and other contributors, CC BY 4.0.
               image: "assets/icons/house-emoji.svg",
-              url: "https://github.com/mhrgn-trk/tehran-apartment-price-estimator",
+              url: "https://github.com/Ftme-trk/tehran-apartment-price-estimator",
               linkLabel: "View project repository",
             },
           ],
@@ -74,7 +74,7 @@ const portfolio = {
             {
               title: "SmartRAG",
               description: "A local document assistant built with Python, Streamlit, and ChromaDB for indexing documents and exploring their contents.",
-              url: "https://github.com/mhrgn-trk/SmartRAG",
+              url: "https://github.com/Ftme-trk/SmartRAG",
             },
           ],
         },
@@ -89,7 +89,7 @@ const portfolio = {
               
               image: "assets/images/ripe-orange.jpg",
               description: "A research project focused on distinguishing ripe oranges from unripe ones.",
-              url: "https://github.com/mhrgn-trk/orange-ripeness-classifier",
+              url: "https://github.com/Ftme-trk/orange-ripeness-classifier",
             },
             
           ],
@@ -108,7 +108,7 @@ const portfolio = {
             {
               title: "Transaction Management API",
               description: "A FastAPI backend for recording expenses and income, with JWT authentication and spending reports.",
-              url: "https://github.com/mhrgn-trk/biling-management-api-service",
+              url: "https://github.com/Ftme-trk/biling-management-api-service",
             },
           ],
         },
